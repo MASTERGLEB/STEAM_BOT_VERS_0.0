@@ -1,0 +1,5 @@
+if(EXISTS "/home/glebasido/BOT_STEAM_VERS_0.0/out/build/GCC 15.2.0 x86_64-linux-gnu/tests/bot_tests[1]_tests.cmake")
+  include("/home/glebasido/BOT_STEAM_VERS_0.0/out/build/GCC 15.2.0 x86_64-linux-gnu/tests/bot_tests[1]_tests.cmake")
+else()
+  add_test(bot_tests_NOT_BUILT bot_tests_NOT_BUILT)
+endif()

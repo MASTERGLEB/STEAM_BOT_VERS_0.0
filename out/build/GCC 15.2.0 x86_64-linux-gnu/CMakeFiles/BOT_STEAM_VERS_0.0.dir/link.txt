@@ -1,0 +1,1 @@
+/usr/bin/g++ -g -Wl,--dependency-file=CMakeFiles/BOT_STEAM_VERS_0.0.dir/link.d CMakeFiles/BOT_STEAM_VERS_0.0.dir/src/main.cpp.o CMakeFiles/BOT_STEAM_VERS_0.0.dir/src/HttpClient.cpp.o CMakeFiles/BOT_STEAM_VERS_0.0.dir/src/MarketApi.cpp.o CMakeFiles/BOT_STEAM_VERS_0.0.dir/src/Bot.cpp.o -o BOT_STEAM_VERS_0.0  /usr/lib/x86_64-linux-gnu/libcurl.so /usr/lib/x86_64-linux-gnu/libcurl.so

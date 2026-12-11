@@ -1,0 +1,205 @@
+{
+  "tests": 35,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "HttpClientEncode",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "SpaceBecomesPercent20NotPlus",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 12
+        },
+        {
+          "name": "SpecialCharactersAreEscaped",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 16
+        },
+        {
+          "name": "PlainNameUnchanged",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 20
+        },
+        {
+          "name": "EmptyString",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 24
+        },
+        {
+          "name": "FullUrlGetsFullyEscaped_Regression404",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 30
+        },
+        {
+          "name": "DoubleEncodingProducesPercent25_Regression404",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_http_client.cpp",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "name": "MarketApiTest",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "GetListings_BuildsExpectedUrl",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 26
+        },
+        {
+          "name": "GetListings_DefaultCountIs10",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 40
+        },
+        {
+          "name": "GetListings_ParsesAndSortsByTotalAscending",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 49
+        },
+        {
+          "name": "GetListings_SkipsEntriesWithoutConvertedPrice",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 61
+        },
+        {
+          "name": "GetListings_SuccessFalse_ReturnsEmpty",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 73
+        },
+        {
+          "name": "GetListings_NoListingInfo_ReturnsEmpty",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 78
+        },
+        {
+          "name": "GetListings_EmptyListingInfo_ReturnsEmpty",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 83
+        },
+        {
+          "name": "GetListings_Http429_ThrowsRateLimit",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 88
+        },
+        {
+          "name": "GetListings_Http404_ThrowsWithStatus",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 94
+        },
+        {
+          "name": "GetListings_Http500_Throws",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 100
+        },
+        {
+          "name": "GetListings_HtmlBodyWith200_Throws_Regression",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "name": "MarketApiBuyTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "Buy_PostsToBuylistingUrlWithLotId",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 118
+        },
+        {
+          "name": "Buy_BodyContainsAllFormFields",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 128
+        },
+        {
+          "name": "Buy_SendsRequiredHeaders",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 144
+        },
+        {
+          "name": "Buy_Success_ReturnsTrueAndFillsMessage",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 162
+        },
+        {
+          "name": "Buy_NonOkStatus_ReturnsFalse",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 169
+        },
+        {
+          "name": "Buy_InvalidJson_ReturnsFalseWithoutThrowing",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 176
+        },
+        {
+          "name": "Buy_JsonWithoutWalletInfo_ReturnsFalse",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_market_api.cpp",
+          "line": 182
+        }
+      ]
+    },
+    {
+      "name": "BotTest",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "NoListings_DoesNotBuy",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 34
+        },
+        {
+          "name": "PriceAboveMaxTotal_DoesNotBuy",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 42
+        },
+        {
+          "name": "PriceAboveBudget_DoesNotBuy",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 49
+        },
+        {
+          "name": "PriceExactlyAtMaxTotal_Buys",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 56
+        },
+        {
+          "name": "PriceExactlyAtBudget_Buys",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 64
+        },
+        {
+          "name": "DryRun_NeverCallsBuyAndKeepsBudget",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 72
+        },
+        {
+          "name": "SuccessfulBuy_DecreasesBudgetByTotal",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 82
+        },
+        {
+          "name": "FailedBuy_KeepsBudgetAndPrintsServerMessage",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 91
+        },
+        {
+          "name": "BuysTheFirstListingFromApi_TheCheapest",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 101
+        },
+        {
+          "name": "ApiException_PropagatesToCaller",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 111
+        },
+        {
+          "name": "BudgetSpentAcrossSeveralPurchases",
+          "file": "\/home\/glebasido\/BOT_STEAM_VERS_0.0\/tests\/test_bot.cpp",
+          "line": 119
+        }
+      ]
+    }
+  ]
+}

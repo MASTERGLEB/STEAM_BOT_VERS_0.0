@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/test_http_client.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/tests/test_http_client.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/tests/test_http_client.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/test_http_client.cpp.o"
+},
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/test_market_api.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/tests/test_market_api.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/tests/test_market_api.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/test_market_api.cpp.o"
+},
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/test_bot.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/tests/test_bot.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/tests/test_bot.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/test_bot.cpp.o"
+},
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/__/src/HttpClient.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/src/HttpClient.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/src/HttpClient.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/__/src/HttpClient.cpp.o"
+},
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/__/src/MarketApi.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/src/MarketApi.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/src/MarketApi.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/__/src/MarketApi.cpp.o"
+},
+{
+  "directory": "/home/glebasido/BOT_STEAM_VERS_0.0/build/tests",
+  "command": "/usr/bin/c++  -I/home/glebasido/BOT_STEAM_VERS_0.0/tests/../src -std=gnu++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bot_tests.dir/__/src/Bot.cpp.o -c /home/glebasido/BOT_STEAM_VERS_0.0/src/Bot.cpp",
+  "file": "/home/glebasido/BOT_STEAM_VERS_0.0/src/Bot.cpp",
+  "output": "tests/CMakeFiles/bot_tests.dir/__/src/Bot.cpp.o"
+}
+]

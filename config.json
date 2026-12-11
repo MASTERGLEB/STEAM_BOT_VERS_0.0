@@ -1,0 +1,10 @@
+{
+  "sessionid":"e5d98a834bd61adfb60603b9",
+  "steamLoginSecure":"76561199673539230%7C%7CeyAidHlwIjogIkpXVCIsICJhbGciOiAiRWREU0EiIH0.eyAiaXNzIjogInI6MDAwRV8yOTAxOEQxM18yQjExNyIsICJzdWIiOiAiNzY1NjExOTk2NzM1MzkyMzAiLCAiYXVkIjogWyAid2ViOmNvbW11bml0eSIgXSwgImV4cCI6IDE3OTY5NzE1NjIsICJuYmYiOiAxNzg4MjQ0MjA3LCAiaWF0IjogMTc5Njg4NDIwNywgImp0aSI6ICIwMDAzXzI5NDM4MERDX0ZEM0JEIiwgIm9hdCI6IDE3OTI1Njc1MzUsICJydF9leHAiOiAxODEwNzc1MzQ3LCAicGVyIjogMCwgImlwX3N1YmplY3QiOiAiMTc4LjE2My4yMTIuMjExIiwgImlwX2NvbmZpcm1lciI6ICIxNzguMTYzLjIxMi4yMTEiIH0.RwPnATpQeISfgR-c6VRsInS1ijSyJXvQfw0YfBQJCsT80uTEhjkB4NLoq2tJsBtxPjb_l5S74nQKyn3mIJX_Dg",
+  "currency": 2,
+  "budget": 30,
+  "dry_run": true,  
+  "items": [
+  { "name": "Stag of the Northlight", "max_total": 15 }
+]
+}
